@@ -1,0 +1,17 @@
+﻿@"
+# Dependencias y builds
+node_modules/
+.next/
+out/
+dist/
+
+# Env y runtime
+.env*
+!.env.example
+.vercel/
+netlify/functions/
+
+# SO / editor
+.DS_Store
+Thumbs.db
+.vscode/
