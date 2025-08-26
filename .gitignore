@@ -2,6 +2,12 @@
 # Dependencias y builds
 node_modules/
 .next/
+.next
+.env
+.env.local
+.npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
 out/
 dist/
 
